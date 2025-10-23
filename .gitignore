@@ -1,1 +1,20 @@
+# Игнорируем виртуальное окружение
+bin/
+lib/
+share/
+pyvenv.cfg
 
+# Не игнорируем исходный код и нужные файлы
+!code/
+!*.py
+!README.md
+
+# Игнорируем временные файлы Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.env
+*.venv
+.env/
+.venv/
